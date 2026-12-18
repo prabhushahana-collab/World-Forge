@@ -1,0 +1,14 @@
+World-Forge/
+│
+├── backend/
+│   ├── app.py
+│   ├── routes/
+│   │   └── upload.py
+│   └── utils/
+│
+├── frontend/
+│
+├── uploads/
+├── outputs/
+├── docs/
+└── README.md
